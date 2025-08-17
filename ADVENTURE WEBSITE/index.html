@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parallax Website</title>
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "poppins", "sans-serif";
+      }
+
+      main {
+        height: 100vh;
+        /* width: 100%; */
+        overflow-x: hidden;
+        perspective: 10px;
+      }
+
+      .container {
+        position: relative;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transform-style: preserve-3d;
+        z-index: -1;
+      }
+
+      .container img {
+        position: absolute;
+        height: 100vh;
+        width: 100%;
+        object-fit: cover;
+        z-index: -1;
+      }
+
+      #background {
+        transform: translateZ(-39px) scale(5);
+      }
+
+      #foreground {
+        transform: translateZ(-20px) scale(3);
+      }
+
+      .container h1 {
+        position: absolute;
+        top: 3rem;
+        color: #fff;
+        left: 50%;
+        transform: translateX(-50%);
+        text-transform: uppercase;
+        font-size: 10rem;
+        font-weight: 700;
+        text-shadow: 0 0 2px black;
+      }
+
+      section {
+        background: rgb(45, 45, 45);
+        color: #fff;
+        padding: 5rem 0px;
+      }
+
+      section h2 {
+        font-size: 5rem;
+        padding: 0 10rem;
+      }
+
+      .text {
+        font-size: 1.5rem;
+        padding: 0 10rem;
+        margin: 5rem 0;
+      }
+
+      .bg1 {
+        background-image: url(../Images/sport-1.jpg);
+      }
+
+      .bg2 {
+        background-image: url(../Images/sport-2.jpg);
+      }
+
+      .bg3 {
+        background-image: url(../Images/sport-3.jpg);
+      }
+
+      .box {
+        height: 500px;
+        width: 100%;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        position: relative;
+      }
+
+      .box h4 {
+        font-size: 3.5rem;
+        color: black;
+        font-weight: 600;
+        text-transform: uppercase;
+        background-color: white;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 0 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <img src="../Images/background.png" alt="background" id="background" />
+        <img src="../Images/foreground.png" alt="foreground" id="foreground" />
+        <h1>Adventure</h1>
+      </div>
+
+      <section>
+        <h2>Adventure Time !</h2>
+        <p class="text">
+          Adventure is the heartbeat of a life well-lived, a captivating pursuit that pushes us beyond the familiar and into the unknown. It's the thrill of scaling a jagged mountain peak, the peacefulness of navigating a dense forest, or the awe of exploring an ancient city. These journeys are not merely about reaching a destination; they are about the experiences, the challenges, and the personal growth that come with stepping outside your comfort zone. Each new landscape, culture, and encounter we seek out adds a chapter to our own story, creating a rich tapestry of memories and lessons that truly make us feel alive.
+          <br /><br />
+         The pursuit of adventure is woven into the very fabric of human history. From the early explorers who sailed uncharted seas to the astronauts who ventured into the cosmos, it's our innate curiosity that has always driven us forward. It's no wonder that a person who embraces adventure is often seen as resilient and resourceful, equipped with a unique perspective on the world. By daring to wander off the beaten path, we don't just find new places; we often find a new part of ourselves.
+        </p>
+
+        <div class="box bg1">
+          <h4>BIKING</h4>
+        </div>
+        <p class="text">
+          Biking offers an unparalleled sense of freedom, allowing you to explore the world at a pace that is both exhilarating and intimate. You can feel the wind in your face and the sun on your skin as you pedal through rolling hills, dense forests, or along scenic coastlines. Whether it's a short jaunt to a local cafe or a multi-day tour across a new country, each journey on two wheels presents an opportunity to discover hidden gems and connect with nature and local cultures in a way that is simply not possible from a car. The rhythmic motion of pedaling becomes a form of meditation, a way to clear the mind and focus on the simple joy of movement.
+          <br /><br />
+          One of the most remarkable aspects of biking is its ability to transform a simple trip into a true adventure. Did you know that the longest continuous bicycle path in the world is the EuroVelo network, spanning over 90,000 kilometers across Europe? Or that the highest bicycle race in the world is the Tour of the Great Himalaya, reaching altitudes of over 5,000 meters? Biking is a fantastic way to combine physical fitness with travel, offering a low-impact yet high-reward activity that builds both endurance and resilience. It's a sport where the journey truly is the destination, and every turn of the wheel brings a new story to tell and a new memory to cherish.
+        </p>
+
+        <div class="box bg2">
+          <h4>PARA GLIDING</h4>
+        </div>
+        <p class="text">
+          Drifting silently above a patchwork of emerald fields and cerulean lakes, paragliding offers a unique perspective on the world below. It's a sport that combines the thrill of flight with a profound sense of tranquility, as pilots harness the wind's invisible currents to soar like an eagle. Unlike the noisy engines of a plane, the only sounds are the gentle rustling of the canopy and the whispering of the breeze, creating a serene and immersive experience. With nothing but a harness and a fabric wing, paragliders can stay airborne for hours, navigating thermals and updrafts to climb thousands of feet, witnessing breathtaking panoramas unfold beneath them. This simple yet sophisticated form of flight makes the dream of human-powered soaring a beautiful reality, accessible to anyone seeking to touch the sky.
+          <br /><br />
+          The accessible nature of paragliding is one of its most appealing qualities; it requires no prior experience for tandem flights, allowing anyone to share in the magic of flight with a certified pilot. The sport's equipment is remarkably lightweight and portable, fitting into a large backpack, which allows enthusiasts to launch from remote mountain peaks or coastal cliffs. In regions like the Swiss Alps, the Himalayas, and the coastal ranges of California, paragliding has become a popular way to explore landscapes from an entirely new vantage point. It's a sport of patience and precision, where understanding atmospheric conditions and wind patterns is key to a successful flight. Paragliding isn't just an extreme sport; it's a meditative journey that connects you with nature's elemental forces, providing a sense of freedom and wonder that is hard to find anywhere else.
+        </p>
+
+        <div class="box bg3">
+          <h4>SURFING</h4>
+        </div>
+        <p class="text">
+          Riding the crest of a powerful ocean wave is an exhilarating dance between human and nature. It's a sport that demands respect for the sea, an understanding of its rhythms, and a deep sense of balance and timing. Surfers paddle out, often at dawn, to catch the perfect swell, becoming part of the ocean's vast, dynamic landscape. This pursuit of the ultimate ride is more than just a sport; it's a lifestyle rooted in a profound connection to the marine environment and a community bound by a shared passion for the waves.
+          <br /><br />
+          The origins of surfing can be traced back thousands of years to ancient Polynesian cultures, particularly in Hawaii, where it was known as "he'e nalu" or "wave-sliding." This was not merely a recreational activity but a significant part of their society, often associated with royalty and spiritual ceremonies. Today, from the legendary breaks of Pipeline in Hawaii to the monstrous waves of Nazaré, Portugal, surfers continue to push the boundaries of what is possible, showcasing an incredible blend of athleticism, artistry, and courage. The sensation of gliding across the water, powered by the raw energy of the ocean, is a unique experience that captivates the soul and leaves a lasting impression on all who dare to try.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
